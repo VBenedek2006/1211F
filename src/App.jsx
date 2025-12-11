@@ -11,7 +11,7 @@ const App = () => {
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState(null);
 
-  const API_BASE = 'http://localhost:3306/cartdb'; 
+  const API_BASE = 'http://localhost:3306/api'; 
 
   useEffect(() => {
     const fetchData = async () => {
